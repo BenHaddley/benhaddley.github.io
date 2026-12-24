@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "./static/css/main.865b3b9a.css",
+    "main.js": "./static/js/main.177c6652.js",
+    "static/js/646.97f10d9f.chunk.js": "./static/js/646.97f10d9f.chunk.js",
+    "static/js/88.98e0bc20.chunk.js": "./static/js/88.98e0bc20.chunk.js",
+    "static/media/ignition.mp3": "./static/media/ignition.7c2c5c4b9cc47e5fe2cb.mp3",
+    "static/media/thruster_fire.ogg": "./static/media/thruster_fire.8e365c2a8bab62407028.ogg",
+    "static/media/computer_noise.ogg": "./static/media/computer_noise.6357bf72f740dddc38c9.ogg",
+    "static/media/space_engine_low.ogg": "./static/media/space_engine_low.9abde80fe8be176f4c4e.ogg",
+    "static/media/explosion_crunch.ogg": "./static/media/explosion_crunch.fd8806946302de8429e4.ogg",
+    "static/media/force_field.ogg": "./static/media/force_field.555d7808707a2f43a759.ogg",
+    "static/media/laser_large.ogg": "./static/media/laser_large.7d713dd57aa4f3ec30fc.ogg",
+    "static/media/door_close.ogg": "./static/media/door_close.1fdc6112a32c4a5f1037.ogg",
+    "static/media/door_open.ogg": "./static/media/door_open.df2a56f9db7c17e0392b.ogg",
+    "static/media/ibm-plex-mono-latin-400-normal.woff2": "./static/media/ibm-plex-mono-latin-400-normal.631eb36b43205f2ad8a9.woff2",
+    "static/media/low_frequency_explosion.ogg": "./static/media/low_frequency_explosion.3b4e1d54c8800ca5dc1e.ogg",
+    "static/media/ibm-plex-mono-latin-400-normal.woff": "./static/media/ibm-plex-mono-latin-400-normal.7128f5900503fecf2e22.woff",
+    "static/media/laser_retro.ogg": "./static/media/laser_retro.94ea66a29ef30a418290.ogg",
+    "static/media/impact_punch_heavy.ogg": "./static/media/impact_punch_heavy.610fba7f3241cf9fa7dc.ogg",
+    "static/media/impact_plate_heavy.ogg": "./static/media/impact_plate_heavy.c2738a9af3f916f2af52.ogg",
+    "static/media/footstep_grass.ogg": "./static/media/footstep_grass.db3b56a2832535aeba2b.ogg",
+    "static/media/footstep_snow.ogg": "./static/media/footstep_snow.10b44ec00bcdcfbd1067.ogg",
+    "static/media/impact_metal_light.ogg": "./static/media/impact_metal_light.2e883d4546c846de64b1.ogg",
+    "static/media/impact_glass_heavy.ogg": "./static/media/impact_glass_heavy.3c4a9fa6c7a7271b4bd0.ogg",
+    "static/media/laser_small.ogg": "./static/media/laser_small.a930df1dd54350c32c44.ogg",
+    "static/media/impact_metal_medium.ogg": "./static/media/impact_metal_medium.5af4e56afb98493a8dc6.ogg",
+    "static/media/ms_sans_serif.woff2": "./static/media/ms_sans_serif.0348082abb503fb6a8c2.woff2",
+    "static/media/ms_sans_serif_bold.woff2": "./static/media/ms_sans_serif_bold.7fcf57cc6e87ecddbf64.woff2",
+    "static/media/impact_metal_heavy.ogg": "./static/media/impact_metal_heavy.8e32d05d431f81b36f91.ogg",
+    "static/media/footstep_concrete.ogg": "./static/media/footstep_concrete.2c61d0f789a1d139da64.ogg",
+    "index.html": "./index.html"
+  },
+  "entrypoints": [
+    "static/css/main.865b3b9a.css",
+    "static/js/main.177c6652.js"
+  ]
+}

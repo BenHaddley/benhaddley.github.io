@@ -1,0 +1,149 @@
+[
+  {
+    "name": "footstep_concrete",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/footstep_concrete_000.ogg",
+    "file": "addons/kenney impact sounds/footstep_concrete_000.ogg",
+    "bytes": 5808,
+    "blob": "163cc56468f1734fe694351e7ff984699afa8b86"
+  },
+  {
+    "name": "footstep_snow",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/footstep_snow_000.ogg",
+    "file": "addons/kenney impact sounds/footstep_snow_000.ogg",
+    "bytes": 7880,
+    "blob": "be47875cbf254a8d0328a2279d873c72091dd5b1"
+  },
+  {
+    "name": "footstep_grass",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/footstep_grass_000.ogg",
+    "file": "addons/kenney impact sounds/footstep_grass_000.ogg",
+    "bytes": 8290,
+    "blob": "5b5ec879a5ca457d18ad01a81af805409e35207f"
+  },
+  {
+    "name": "impact_metal_heavy",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/impact_metal_heavy_000.ogg",
+    "file": "addons/kenney impact sounds/impact_metal_heavy_000.ogg",
+    "bytes": 6110,
+    "blob": "d4432f48b6ff5b4a501045ef0b8068963ef5530d"
+  },
+  {
+    "name": "impact_metal_light",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/impact_metal_light_000.ogg",
+    "file": "addons/kenney impact sounds/impact_metal_light_000.ogg",
+    "bytes": 7651,
+    "blob": "7d49262cc9f69eb517cf644f61940ace16714f22"
+  },
+  {
+    "name": "impact_metal_medium",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/impact_metal_medium_000.ogg",
+    "file": "addons/kenney impact sounds/impact_metal_medium_000.ogg",
+    "bytes": 7117,
+    "blob": "2b1bbe397a4159d1474a6438cb5b3e9ad0378f2b"
+  },
+  {
+    "name": "impact_plate_heavy",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/impact_plate_heavy_000.ogg",
+    "file": "addons/kenney impact sounds/impact_plate_heavy_000.ogg",
+    "bytes": 10032,
+    "blob": "ac09f229be6ed3bacc23becd7d1394b360b04654"
+  },
+  {
+    "name": "impact_glass_heavy",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/impact_glass_heavy_000.ogg",
+    "file": "addons/kenney impact sounds/impact_glass_heavy_000.ogg",
+    "bytes": 7403,
+    "blob": "b9cbaad034d2da26dffcfbc0bead1abcf595f560"
+  },
+  {
+    "name": "impact_punch_heavy",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/addons/kenney%20impact%20sounds/impact_punch_heavy_000.ogg",
+    "file": "addons/kenney impact sounds/impact_punch_heavy_000.ogg",
+    "bytes": 11617,
+    "blob": "55e70b52ca082c89326bac62a02505c0ba750260"
+  },
+  {
+    "name": "LICENSE",
+    "url": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot/blob/999dd1684873f8b020a3aa5b26e713da21688924/LICENSE",
+    "file": "LICENSE",
+    "bytes": 7048,
+    "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+  },
+  {
+    "name": "door_open",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/door_open_000.ogg",
+    "file": "addons/kenney sci-fi sounds/door_open_000.ogg",
+    "bytes": 19616,
+    "blob": "7bf1f24fcc6302dfb3dabc3e8ce82cea238fc0dc"
+  },
+  {
+    "name": "door_close",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/door_close_000.ogg",
+    "file": "addons/kenney sci-fi sounds/door_close_000.ogg",
+    "bytes": 20369,
+    "blob": "7340960ca035e2d915b0ce9dfc479bfb680adc78"
+  },
+  {
+    "name": "explosion_crunch",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/explosion_crunch_000.ogg",
+    "file": "addons/kenney sci-fi sounds/explosion_crunch_000.ogg",
+    "bytes": 28274,
+    "blob": "019e53664abf859fc5529f95d0db23fa3ac1e42d"
+  },
+  {
+    "name": "low_frequency_explosion",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/low_frequency_explosion_000.ogg",
+    "file": "addons/kenney sci-fi sounds/low_frequency_explosion_000.ogg",
+    "bytes": 14317,
+    "blob": "510ac8421211682e4e3edb3df1769e8f71ee9b1d"
+  },
+  {
+    "name": "laser_large",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/laser_large_000.ogg",
+    "file": "addons/kenney sci-fi sounds/laser_large_000.ogg",
+    "bytes": 25566,
+    "blob": "1fe6edff924d9b87ad90a3a15c80de9bbd69da37"
+  },
+  {
+    "name": "laser_small",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/laser_small_000.ogg",
+    "file": "addons/kenney sci-fi sounds/laser_small_000.ogg",
+    "bytes": 7286,
+    "blob": "73ef94a9fdd4a0dc5e5fbc9b9786b349da581d68"
+  },
+  {
+    "name": "laser_retro",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/laser_retro_000.ogg",
+    "file": "addons/kenney sci-fi sounds/laser_retro_000.ogg",
+    "bytes": 12588,
+    "blob": "c615422a33ea7d6206eee726f504a845aa47fa26"
+  },
+  {
+    "name": "force_field",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/force_field_000.ogg",
+    "file": "addons/kenney sci-fi sounds/force_field_000.ogg",
+    "bytes": 25672,
+    "blob": "6b5cd23d1e156719a5db45620d59a7e1924c06eb"
+  },
+  {
+    "name": "thruster_fire",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/thruster_fire_000.ogg",
+    "file": "addons/kenney sci-fi sounds/thruster_fire_000.ogg",
+    "bytes": 201216,
+    "blob": "2f7a3fd6f2b68f6ce51c4ef5f2e7f5a81f606056"
+  },
+  {
+    "name": "space_engine_low",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/space_engine_low_000.ogg",
+    "file": "addons/kenney sci-fi sounds/space_engine_low_000.ogg",
+    "bytes": 99760,
+    "blob": "7171fd880a65753f42f4f7802297215dee335a71"
+  },
+  {
+    "name": "computer_noise",
+    "url": "https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot/blob/c094967fe930c57ddb376f67c75f8aa0296690b7/addons/kenney%20sci-fi%20sounds/computer_noise_000.ogg",
+    "file": "addons/kenney sci-fi sounds/computer_noise_000.ogg",
+    "bytes": 119024,
+    "blob": "2221e9e3d52716cdae70ba3c33f45d18beac35a0"
+  }
+]
